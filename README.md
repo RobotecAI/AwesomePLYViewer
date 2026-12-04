@@ -230,3 +230,7 @@ culling and sorting take about 100 ms each. Compressed formats (`.spz`, compress
 
 raylib 5.5 reads the 32-bit indices of a glTF mesh as 16-bit ones, so a glTF mesh with more than 65536 vertices would
 come out wrong; the viewer refuses it. `.ply` meshes of any size work.
+
+## License
+
+MIT: see [LICENSE](LICENSE). This covers the viewer's code only, not the example scenes listed above.
